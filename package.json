@@ -1,0 +1,14 @@
+{
+  "name": "telegram-bot-tasks",
+  "version": "1.0.0",
+  "description": "بوت Telegram لإدارة المهام والمستخدمين",
+  "main": "bot.js",
+  "type": "module",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "node-telegram-bot-api": "^0.61.0",
+    "@supabase/supabase-js": "^2.10.0"
+  }
+}
